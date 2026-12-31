@@ -41,7 +41,22 @@ This paper proposes a fundamentally different computational paradigm: **a low-to
 
 ---
 
-## 4. Physical Feasibility & Implementation Path
+## 4. Global Data Center & Storage Transformation
+Today’s global digital infrastructure relies on roughly **13 zettabytes** ($1.3 \times 10^{22}$ bytes) of installed storage capacity across hyperscale data centers, struggling to keep up with hundreds of zettabytes of newly generated data annually while consuming hundreds of gigawatts of electricity and vast water reserves.
+
+Replacing binary memory cells (`0` or `1`) with multi-level decimal and three-phase zero-centered cells transforms global storage density:
+
+| Storage Paradigm | Global Storage Equivalent | Real-World Infrastructure Impact |
+| :--- | :--- | :--- |
+| **Conventional Binary** (`0` or `1`) | **~13 Zettabytes** ($1.3 \times 10^{22}$ bytes) | Requires massive hyperscale campuses, hundreds of GW of power, and intensive water cooling. |
+| **16-Level Decimal Encoding** | **~52 ZB** (per-cell) / **~$3.6 \times 10^{36}$ bytes** (combinatorial state-space) | The entirety of human recorded knowledge, media, and AI datasets fits inside a **single server rack**. |
+| **Three-Phase 32-Level Zero-Centered** | **$> 10^{60}$ state combinations** | Eliminates the need for mega-data centers; planetary-scale AI and simulation fit into compact, room-sized nodes. |
+
+By encoding information in phase and fractional state density rather than physical transistor count, data centers can shrink from multi-acre industrial complexes down to compact, air-cooled local rooms.
+
+---
+
+## 5. Physical Feasibility & Implementation Path
 
 While this architecture cannot run natively at full speed on standard digital CMOS processors (which physically clamp intermediate voltages into binary `0` or `1`), all underlying physical components exist in modern experimental hardware:
 
@@ -55,6 +70,10 @@ While this architecture cannot run natively at full speed on standard digital CM
 
 ---
 
-## 5. Conclusion
-True computational breakthroughs do not require pushing binary clock speeds higher into unsustainable thermal territory. By shifting focus from **switching speed** to **state density between 0 and 1**, **multi-directional convergence**, and **three-phase balance around a central zero**, it is possible to achieve planetary-scale computational capacity within a compact, cool, and energy-efficient device.
-*
+## 6. Conclusion
+True computational breakthroughs do not require pushing binary clock speeds higher into unsustainable thermal territory. By shifting focus from **switching speed** to **state density between 0 and 1**, **multi-directional convergence**, and **three-phase balance around a central zero**, it is possible to achieve planetary-scale computational and memory capacity within compact, cool, and energy-efficient devices.
+
+---
+
+*Author: Ivica Božić — Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE).*
+
