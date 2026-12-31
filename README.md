@@ -87,4 +87,13 @@ While this architecture cannot run natively at full speed on standard digital CM
 
 ---
 
-*Author: Ivica Božić — Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE).*
+*Author: Ivica Božić — 
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+Copyright (c) 2026 Ivica Božić
+
+This work (Three-Phase Zero-Centered Multi-Directional Decimal Computing - 3P-ZCDC) is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License.
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-sa/4.0/
+*
