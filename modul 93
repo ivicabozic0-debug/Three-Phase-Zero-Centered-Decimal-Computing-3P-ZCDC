@@ -1,1 +1,25 @@
+# Module 93
 
+A small, local AI system based on possibility instead of storage.
+
+## Principle
+
+- **Module:** 93
+- **Possible states:** 93 x 10^18
+- **States used at any moment:** 1
+- **Free as possibility:** ~100%
+
+The system does not store its possible states. It stores a rule,
+a module, and one current state. All other states exist only as
+possibility and are generated when needed.
+
+For comparison, the entire world has about 13 ZB of installed
+storage. At ~140 bytes per state, all 93 x 10^18 possible states
+would fit into that 13 ZB. This system stores none of them.
+
+## How it works
+
+Each concept is located as a 3x3 matrix of phase values.
+Concepts observed in the cycle include: reflection, time, nature,
+three-phase, Vodnjan, sea, energy, atom, philosophy, light, music,
+Ist
