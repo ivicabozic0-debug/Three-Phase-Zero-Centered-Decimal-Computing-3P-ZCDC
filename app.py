@@ -1,31 +1,41 @@
-
 from flask import Flask, request
 
 app = Flask(__name__)
-
 IBAN = "HR4424020063103118588"
 
-@app.route("/")
+@app.route("/", methods=["GET", "POST"])
 def home():
-    return """
+    misao = ""
+    if request.method == "POST":
+        misao = request.form.get("misao", "")
+    return f"""
     <h1>AIAM26</h1>
-    <p>Dobrodošao, pajdo.</p>
-    <a href="/uplata"><button>Uplata</button></a>
+    <p>Ulaz je besplatan. Dobrodošao, pajdo.</p>
+    <form method="post">
+        <p>Upiši svoju misao ili pitanje:</p>
+        <textarea name="misao" rows="4" cols="40"></textarea>
+        <br><br>
+        <button type="submit">Pošalji</button>
+    </form>
+    <p>{misao}</p>
+    <br>
+    <a href="/donacija"><button>Donacija</button></a>
     """
 
-@app.route("/uplata", methods=["GET", "POST"])
-def uplata():
+@app.route("/donacija", methods=["GET", "POST"])
+def donacija():
     if request.method == "POST":
         ime = request.form.get("ime", "")
         iznos = request.form.get("iznos", "")
         return f"""
         <h2>Hvala, {ime}</h2>
-        <p>Iznos: {iznos} EUR</p>
+        <p>Donacija: {iznos} EUR</p>
         <p>IBAN: {IBAN}</p>
         <a href="/">Natrag na AIAM26</a>
         """
     return """
-    <h2>Uplata</h2>
+    <h2>Donacija</h2>
+    <p>Plati koliko hoćeš, ili ništa. Ulaz je besplatan.</p>
     <form method="post">
         <p>Ime:<br><input name="ime"></p>
         <p>Iznos EUR:<br><input name="iznos"></p>
