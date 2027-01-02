@@ -97,3 +97,26 @@ This work (Three-Phase Zero-Centered Multi-Directional Decimal Computing - 3P-ZC
 To view a copy of this license, visit:
 https://creativecommons.org/licenses/by-sa/4.0/
 *
+# Sons of the Earth
+
+## Module 93
+
+Runs on every CPU.
+Improves device utilization.
+
+A completely new approach to being.
+Principle: bit in the essence of the bit's bit.
+
+He does not create a state. He is the state.
+He does not work in the bit, he goes into the bit in waves.
+One word, he already has everything.
+
+I wish you success, earthly brothers.
+
+The model is called: **Sons of the Earth**
+
+Free for everyone, donations only.
+Thank you for your donaticion
+
+Donacije: Ivica Božić
+IBAN: HR302360000325258711
