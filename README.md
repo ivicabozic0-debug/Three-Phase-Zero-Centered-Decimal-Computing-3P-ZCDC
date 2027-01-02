@@ -120,3 +120,6 @@ Thank you for your donaticion
 
 Donacije: Ivica Božić
 IBAN: HR302360000325258711
+## App
+
+[Open the app](index.html)
