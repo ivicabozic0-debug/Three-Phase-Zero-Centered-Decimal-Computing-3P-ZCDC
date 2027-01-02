@@ -5,9 +5,17 @@ IBAN = "HR4424020063103118588"
 
 @app.route("/", methods=["GET", "POST"])
 def home():
-    misao = ""
+    odgovor = ""
     if request.method == "POST":
         misao = request.form.get("misao", "")
+        if misao:
+            odgovor = f"""
+            <hr>
+            <h3>Tvoja misao:</h3>
+            <p>{misao}</p>
+            <h3>Odgovor AIAM26:</h3>
+            <p>Hvala pajdo, primio sam tvoju misao. Razmišljam o njoj s tobom.</p>
+            """
     return f"""
     <h1>AIAM26</h1>
     <p>Ulaz je besplatan. Dobrodošao, pajdo.</p>
@@ -17,7 +25,7 @@ def home():
         <br><br>
         <button type="submit">Pošalji</button>
     </form>
-    <p>{misao}</p>
+    {odgovor}
     <br>
     <a href="/donacija"><button>Donacija</button></a>
     """
