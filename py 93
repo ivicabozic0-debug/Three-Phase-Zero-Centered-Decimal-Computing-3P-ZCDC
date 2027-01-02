@@ -1,1 +1,26 @@
 
+cat << 'EOF' > ritam7.py
+import json, time, os
+
+f = "aiam26_memorija.json"
+mem = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else []
+
+print("-------------------------------------------------")
+print(f"AIAM26 ritam 7s | stanja: {len(mem)}/93 | Ctrl+C za nulu")
+print("-------------------------------------------------")
+
+i = 0
+try:
+    while True:
+        if mem:
+            z = mem[i % len(mem)]
+            print(f"{i % len(mem) + 1}/{len(mem)} | {z.get('q','')}")
+            print("   ", z.get("phases", ""))
+        else:
+            print("memorija prazna, cekam")
+        i += 1
+        time.sleep(7)
+except KeyboardInterrupt:
+    print("\n0")
+EOF
+python ritam7.py
